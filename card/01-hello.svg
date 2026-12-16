@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace">
+  <title>kaviraj murali — ai product engineer</title>
+  <path d="M0 14 Q0 0 14 0 H1186 Q1200 0 1200 14 V300 V300 H0 Z" fill="#0a0a0a"/><path d="M1 300 V15 Q1 1 15 1 H1185 Q1199 1 1199 15 V300 " fill="none" stroke="#2a2a2a" stroke-width="2"/>
+
+  <text x="64" y="78" font-size="22" fill="#8a8a8a">~ $ <tspan fill="#e5e5e5">whoami</tspan></text>
+  <text x="1136" y="78" font-size="18" fill="#8a8a8a" text-anchor="end">0x4B4D</text>
+  <text x="61" y="164" font-size="72" font-weight="700" fill="#e5e5e5" letter-spacing="-2">kaviraj murali</text>
+  <text x="64" y="220" font-size="32" fill="#4ade80">&gt; ai product engineer<tspan>▍<animate attributeName="fill-opacity" values="1;1;0;0" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+  <text x="64" y="266" font-size="20" fill="#8a8a8a">// turning business workflows into ai-powered products</text>
+</svg>

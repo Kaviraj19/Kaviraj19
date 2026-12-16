@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace">
+  <title>about: i build ai-powered products, end to end</title>
+  <path d="M0 0 V0 H1200 V200 V200 H0 Z" fill="#0a0a0a"/><path d="M1 200 V1 M1199 0 V200 " fill="none" stroke="#2a2a2a" stroke-width="2"/>
+
+  <text x="64" y="58" font-size="25" font-weight="700" fill="#e5e5e5">~/about</text><line x1="193" y1="50" x2="1136" y2="50" stroke="#1c1c1c" stroke-width="2"/>
+  <text x="64" y="114" font-size="22" fill="#8a8a8a">$ <tspan fill="#e5e5e5">cat about.txt</tspan></text>
+  <text x="64" y="150" font-size="22" fill="#e5e5e5">i build ai-powered products, end to end.</text>
+  <text x="64" y="182" font-size="22" fill="#e5e5e5">backend, web, mobile — and the automations in between.</text>
+</svg>

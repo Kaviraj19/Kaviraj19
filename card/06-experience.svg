@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace">
+  <title>experience: sde intern @skillrank, ai automation intern @agilesoftlabs</title>
+  <path d="M0 0 V0 H1200 V280 V280 H0 Z" fill="#0a0a0a"/><path d="M1 280 V1 M1199 0 V280 " fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <text x="64" y="58" font-size="25" font-weight="700" fill="#e5e5e5">~/experience</text><line x1="268" y1="50" x2="1136" y2="50" stroke="#1c1c1c" stroke-width="2"/>
+  <text x="64" y="126" font-size="20" fill="#8a8a8a">feb–may 26</text><text x="254" y="126" font-size="24" font-weight="700" fill="#e5e5e5">sde intern <tspan fill="#4ade80">@skillrank</tspan></text><text x="254" y="158" font-size="18" fill="#8a8a8a">react native · fastapi · aws lambda · postgres</text><line x1="64" y1="166" x2="1136" y2="166" stroke="#1c1c1c"/><text x="64" y="208" font-size="20" fill="#8a8a8a">jul–aug 25</text><text x="254" y="208" font-size="24" font-weight="700" fill="#e5e5e5">ai automation intern <tspan fill="#4ade80">@agilesoftlabs</tspan></text><text x="254" y="240" font-size="18" fill="#8a8a8a">python · n8n · llm apis</text>
+</svg>
