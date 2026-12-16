@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" font-family="'JetBrains Mono', 'Fira Code', Consolas, 'SF Mono', Menlo, monospace">
+  <title>hiring? let's talk on linkedin</title>
+  <rect x="2" y="2" width="1196" height="136" rx="8" fill="#4ade80" fill-opacity="0.06" stroke="#4ade80" stroke-width="3"/>
+  <text x="600" y="84" text-anchor="middle" font-size="44" font-weight="700" fill="#4ade80">hiring? let's talk on linkedin <tspan>→<animate attributeName="dx" values="0;10;0" dur="1.4s" repeatCount="indefinite"/></tspan></text>
+</svg>
