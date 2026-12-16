@@ -8,6 +8,6 @@
     <animate attributeName="opacity" values="0.9;0" dur="1.8s" repeatCount="indefinite"/>
   </circle>
   <text x="88" y="66" font-size="24" font-weight="700" fill="#4ade80">open_to_work</text>
-  <text x="56" y="112" font-size="19" fill="#525252">role <tspan fill="#e5e5e5">ai product engineer</tspan>   ·   where <tspan fill="#e5e5e5">remote / india</tspan>   ·   start <tspan fill="#e5e5e5">immediately</tspan></text>
+  <text x="56" y="112" font-size="19" fill="#8a8a8a">role <tspan fill="#e5e5e5">ai product engineer</tspan>   ·   where <tspan fill="#e5e5e5">remote / india</tspan>   ·   start <tspan fill="#e5e5e5">immediately</tspan></text>
 
 </svg>
