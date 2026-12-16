@@ -1,6 +1,6 @@
-<img src="./assets/header.svg" alt="kaviraj murali — ai product engineer" width="100%"/>
+<img src="./assets/hello.svg" alt="kaviraj murali — ai product engineer" width="100%"/>
 
-<a href="https://www.linkedin.com/in/kavirajmurali19/"><img src="./assets/open-to-work.svg" alt="open to work — ai product engineer, remote or india, immediate" width="100%"/></a>
+<a href="https://www.linkedin.com/in/kavirajmurali19/"><img src="./assets/status.svg" alt="open to work — ai product engineer, remote or india, immediate" width="100%"/></a>
 
 ### `~/about`
 
