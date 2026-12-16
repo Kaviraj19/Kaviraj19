@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <title>WanderWorks — Workspace booking platform</title>
+  <rect x="1" y="1" width="598" height="228" rx="18" fill="#0d1117" stroke="#f472b6" stroke-opacity="0.35" stroke-width="2"/>
+  <rect x="1" y="1" width="6" height="228" rx="3" fill="#f472b6"/>
+  <path d="M520 2 h60 a18 18 0 0 1 18 18 v60 z" fill="#f472b6" fill-opacity="0.08"/>
+  <text x="32" y="56" font-size="28" font-weight="800" fill="#e6edf3">WanderWorks</text>
+  <text x="32" y="84" font-size="15" font-weight="600" fill="#f472b6">Workspace booking platform</text>
+  <rect x="469" y="32" width="99" height="24" rx="12" fill="#f472b6" fill-opacity="0.15"/>
+  <text x="518.5" y="49" text-anchor="middle" font-size="11" font-weight="800" letter-spacing="1.2" fill="#f472b6">FULL-STACK</text>
+  <text x="32" y="124" font-size="16" fill="#94a3b8">Book co-working spaces by the hour: reviews, dynamic</text><text x="32" y="148" font-size="16" fill="#94a3b8">pricing, Razorpay payments and booking tickets.</text>
+  <rect x="32" y="176" width="63" height="30" rx="15" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.45"/><text x="63.5" y="196" text-anchor="middle" font-size="13" fill="#f472b6" font-weight="600">React</text><rect x="103" y="176" width="63" height="30" rx="15" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.45"/><text x="134.5" y="196" text-anchor="middle" font-size="13" fill="#f472b6" font-weight="600">Redux</text><rect x="174" y="176" width="78" height="30" rx="15" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.45"/><text x="213.0" y="196" text-anchor="middle" font-size="13" fill="#f472b6" font-weight="600">Express</text><rect x="260" y="176" width="93" height="30" rx="15" fill="#f472b6" fill-opacity="0.12" stroke="#f472b6" stroke-opacity="0.45"/><text x="306.5" y="196" text-anchor="middle" font-size="13" fill="#f472b6" font-weight="600">Sequelize</text>
+</svg>
